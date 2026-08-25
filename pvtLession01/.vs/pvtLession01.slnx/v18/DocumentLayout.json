@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\pvtLession01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B61FE0E2-6CFE-49C9-BD92-56A2F405E409}|..\\pvtLession01MVC\\pvtLession01MVC.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtlession01mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B61FE0E2-6CFE-49C9-BD92-56A2F405E409}|..\\pvtLession01MVC\\pvtLession01MVC.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtlession01mvc\\pvtlession01mvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{882AE3F7-F064-482D-BEE3-BE9A66132426}|pvtLession01\\pvtLession01.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtlession01\\pvtlession01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{882AE3F7-F064-482D-BEE3-BE9A66132426}|pvtLession01\\pvtLession01.csproj|solutionrelative:pvtlession01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\pvtLession01MVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "..\\pvtLession01MVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\pvtLession01MVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "..\\pvtLession01MVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-25T09:12:35.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "pvtLession01MVC",
+              "DocumentMoniker": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\pvtLession01MVC\\pvtLession01MVC.csproj",
+              "RelativeDocumentMoniker": "..\\pvtLession01MVC\\pvtLession01MVC.csproj",
+              "ToolTip": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\pvtLession01MVC\\pvtLession01MVC.csproj",
+              "RelativeToolTip": "..\\pvtLession01MVC\\pvtLession01MVC.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-25T09:10:03.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\pvtLession01\\pvtLession01\\Program.cs",
+              "RelativeDocumentMoniker": "pvtLession01\\Program.cs",
+              "ToolTip": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\pvtLession01\\pvtLession01\\Program.cs",
+              "RelativeToolTip": "pvtLession01\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T09:02:03.323Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

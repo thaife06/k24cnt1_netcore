@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../pvtLession01MVC/pvtLession01MVC.csproj" />
+  <Project Path="pvtLession01/pvtLession01.csproj" />
+</Solution>
