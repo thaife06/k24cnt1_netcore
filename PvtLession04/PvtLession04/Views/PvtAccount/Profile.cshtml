@@ -1,0 +1,98 @@
+﻿@{
+    ViewData["Title"] = "Hồ sơ cá nhân";
+
+    var account = ViewBag.PvtAccount
+        as PvtLesson04Lab.Models.PvtAccount;
+}
+
+@if (account != null)
+{
+    <div class="container">
+
+        <h1 class="text-center mb-4">
+            Hồ sơ cá nhân
+        </h1>
+
+        <div class="card shadow mx-auto"
+             style="max-width: 800px;">
+
+            <div class="row g-0">
+
+                <div class="col-md-4 text-center p-3">
+
+                    <img src="@account.Avatar"
+                         class="img-fluid rounded"
+                         style="width:250px;height:250px;object-fit:cover;"
+                         alt="@account.Name" />
+
+                </div>
+
+                <div class="col-md-8">
+
+                    <div class="card-body">
+
+                        <h2>
+                            @account.Name
+                        </h2>
+
+                        <hr />
+
+                        <p>
+                            <strong>Email:</strong>
+                            @account.Email
+                        </p>
+
+                        <p>
+                            <strong>Số điện thoại:</strong>
+                            @account.Phone
+                        </p>
+
+                        <p>
+                            <strong>Địa chỉ:</strong>
+                            @account.Address
+                        </p>
+
+                        <p>
+                            <strong>Ngày sinh:</strong>
+                            @account.Birthday.ToString("dd/MM/yyyy")
+                        </p>
+
+                        <p>
+                            <strong>Giới tính:</strong>
+
+                            @if (account.Gender == 1)
+                            {
+                                <span>Nam</span>
+                            }
+                            else
+                            {
+                                <span>Nữ</span>
+                            }
+                        </p>
+
+                        <p>
+                            <strong>Giới thiệu:</strong>
+                            @account.Bio
+                        </p>
+
+                        <a href="/PvtAccount"
+                           class="btn btn-secondary">
+                            Quay lại
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+}
+else
+{
+    <div class="alert alert-danger">
+        Không tìm thấy tài khoản.
+    </div>
+}

@@ -1,0 +1,55 @@
+﻿@{
+    ViewData["Title"] = "Danh sách tài khoản";
+
+    var accounts = ViewBag.PvtAccounts as List<PvtLesson04Lab.Models.PvtAccount>;
+}
+
+<h1 class="text-center mb-4">Danh sách tài khoản</h1>
+
+<div class="row">
+
+    @foreach (var account in accounts)
+    {
+        <div class="col-md-4 mb-4">
+
+            <div class="card h-100 shadow">
+
+                <img src="@account.Avatar"
+                     class="card-img-top"
+                     style="height:250px; object-fit:cover;"
+                     alt="@account.Name" />
+
+                <div class="card-body">
+
+                    <h4 class="card-title">
+                        @account.Name
+                    </h4>
+
+                    <p class="card-text">
+                        <strong>Email:</strong>
+                        @account.Email
+                    </p>
+
+                    <p class="card-text">
+                        <strong>SĐT:</strong>
+                        @account.Phone
+                    </p>
+
+                    <p class="card-text">
+                        <strong>Địa chỉ:</strong>
+                        @account.Address
+                    </p>
+
+                    <a href="/PvtAccount/ho-so-cua-toi?id=@account.Id"
+                       class="btn btn-primary">
+                        Xem hồ sơ
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+    }
+
+</div>
