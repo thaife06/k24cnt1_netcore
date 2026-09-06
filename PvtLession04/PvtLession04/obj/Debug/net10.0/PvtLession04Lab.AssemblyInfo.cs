@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PvtLession04Lab")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0399f1097f1e55c4b0ce62b7d286dfda1ae9a154")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c25491a81a99ee828f868a4e3ec11f8dadbfd4a0")]
 [assembly: System.Reflection.AssemblyProductAttribute("PvtLession04Lab")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PvtLession04Lab")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
