@@ -3,28 +3,28 @@
   "WorkspaceRootPath": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession05Views\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{375273DB-F167-0405-5B97-885D06A25833}|PvtLession05Views\\PvtLession05Views.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtlession05views\\pvtlession05views\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{375273DB-F167-0405-5B97-885D06A25833}|PvtLession05Views\\PvtLession05Views.csproj|solutionrelative:pvtlession05views\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{375273DB-F167-0405-5B97-885D06A25833}|PvtLession05Views\\PvtLession05Views.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtlession05views\\pvtlession05views\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{375273DB-F167-0405-5B97-885D06A25833}|PvtLession05Views\\PvtLession05Views.csproj|solutionrelative:pvtlession05views\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{375273DB-F167-0405-5B97-885D06A25833}|PvtLession05Views\\PvtLession05Views.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtlession05views\\pvtlession05views\\views\\home\\razorcode.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{375273DB-F167-0405-5B97-885D06A25833}|PvtLession05Views\\PvtLession05Views.csproj|solutionrelative:pvtlession05views\\views\\home\\razorcode.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{375273DB-F167-0405-5B97-885D06A25833}|PvtLession05Views\\PvtLession05Views.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtlession05views\\pvtlession05views\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{375273DB-F167-0405-5B97-885D06A25833}|PvtLession05Views\\PvtLession05Views.csproj|solutionrelative:pvtlession05views\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{375273DB-F167-0405-5B97-885D06A25833}|PvtLession05Views\\PvtLession05Views.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtlession05views\\pvtlession05views\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{375273DB-F167-0405-5B97-885D06A25833}|PvtLession05Views\\PvtLession05Views.csproj|solutionrelative:pvtlession05views\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{375273DB-F167-0405-5B97-885D06A25833}|PvtLession05Views\\PvtLession05Views.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtlession05views\\pvtlession05views\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{375273DB-F167-0405-5B97-885D06A25833}|PvtLession05Views\\PvtLession05Views.csproj|solutionrelative:pvtlession05views\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{375273DB-F167-0405-5B97-885D06A25833}|PvtLession05Views\\PvtLession05Views.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtlession05views\\pvtlession05views\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{375273DB-F167-0405-5B97-885D06A25833}|PvtLession05Views\\PvtLession05Views.csproj|solutionrelative:pvtlession05views\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{375273DB-F167-0405-5B97-885D06A25833}|PvtLession05Views\\PvtLession05Views.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtlession05views\\pvtlession05views\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{375273DB-F167-0405-5B97-885D06A25833}|PvtLession05Views\\PvtLession05Views.csproj|solutionrelative:pvtlession05views\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{375273DB-F167-0405-5B97-885D06A25833}|PvtLession05Views\\PvtLession05Views.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtlession05views\\pvtlession05views\\views\\home\\razorcode.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{375273DB-F167-0405-5B97-885D06A25833}|PvtLession05Views\\PvtLession05Views.csproj|solutionrelative:pvtlession05views\\views\\home\\razorcode.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{375273DB-F167-0405-5B97-885D06A25833}|PvtLession05Views\\PvtLession05Views.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtlession05views\\pvtlession05views\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{375273DB-F167-0405-5B97-885D06A25833}|PvtLession05Views\\PvtLession05Views.csproj|solutionrelative:pvtlession05views\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,24 +34,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession05Views\\PvtLession05Views\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "PvtLession05Views\\Views\\Shared\\_Layout.cshtml",
               "ToolTip": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession05Views\\PvtLession05Views\\Views\\Shared\\_Layout.cshtml",
               "RelativeToolTip": "PvtLession05Views\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAFEAAAAAAAAAAAAqwGkAAAAHAAAAAAAAAA==",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAswGkAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-09-06T14:38:23.298Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession05Views\\PvtLession05Views\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "PvtLession05Views\\Views\\_ViewImports.cshtml",
@@ -59,24 +59,25 @@
               "RelativeToolTip": "PvtLession05Views\\Views\\_ViewImports.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-09-06T14:28:37.401Z"
+              "WhenOpened": "2026-09-06T14:28:37.401Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "RazorCode.cshtml",
               "DocumentMoniker": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession05Views\\PvtLession05Views\\Views\\Home\\RazorCode.cshtml",
               "RelativeDocumentMoniker": "PvtLession05Views\\Views\\Home\\RazorCode.cshtml",
               "ToolTip": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession05Views\\PvtLession05Views\\Views\\Home\\RazorCode.cshtml",
               "RelativeToolTip": "PvtLession05Views\\Views\\Home\\RazorCode.cshtml",
-              "ViewState": "AgIAACMAAAAAAAAAAAAmwDYAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-09-06T14:27:53.702Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
               "Title": "About.cshtml",
               "DocumentMoniker": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession05Views\\PvtLession05Views\\Views\\Home\\About.cshtml",
               "RelativeDocumentMoniker": "PvtLession05Views\\Views\\Home\\About.cshtml",
@@ -102,7 +103,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
               "Title": "HomeController.cs",
               "DocumentMoniker": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession05Views\\PvtLession05Views\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "PvtLession05Views\\Controllers\\HomeController.cs",

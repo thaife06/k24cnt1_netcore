@@ -1,0 +1,12 @@
+﻿@model IEnumerable<PvtLesson06.Models.Category>
+
+<div style="background-color: #e52b45; padding: 5px 15px; margin: 10px;">
+    <ul style="margin: 0; padding-left: 20px;">
+        @foreach (var item in Model)
+        {
+            <li>
+                @item.CategoryName
+            </li>
+        }
+    </ul>
+</div>

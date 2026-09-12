@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLeesion06\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{73FD171B-103E-435C-A877-8204342BF5C4}|PvtLeesion06\\PvtLeesion06.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtleesion06\\pvtleesion06\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73FD171B-103E-435C-A877-8204342BF5C4}|PvtLeesion06\\PvtLeesion06.csproj|solutionrelative:pvtleesion06\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73FD171B-103E-435C-A877-8204342BF5C4}|PvtLeesion06\\PvtLeesion06.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtleesion06\\pvtleesion06\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{73FD171B-103E-435C-A877-8204342BF5C4}|PvtLeesion06\\PvtLeesion06.csproj|solutionrelative:pvtleesion06\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73FD171B-103E-435C-A877-8204342BF5C4}|PvtLeesion06\\PvtLeesion06.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtleesion06\\pvtleesion06\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{73FD171B-103E-435C-A877-8204342BF5C4}|PvtLeesion06\\PvtLeesion06.csproj|solutionrelative:pvtleesion06\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73FD171B-103E-435C-A877-8204342BF5C4}|PvtLeesion06\\PvtLeesion06.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtleesion06\\pvtleesion06\\views\\home\\razorcode.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{73FD171B-103E-435C-A877-8204342BF5C4}|PvtLeesion06\\PvtLeesion06.csproj|solutionrelative:pvtleesion06\\views\\home\\razorcode.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73FD171B-103E-435C-A877-8204342BF5C4}|PvtLeesion06\\PvtLeesion06.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtleesion06\\pvtleesion06\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{73FD171B-103E-435C-A877-8204342BF5C4}|PvtLeesion06\\PvtLeesion06.csproj|solutionrelative:pvtleesion06\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73FD171B-103E-435C-A877-8204342BF5C4}|PvtLeesion06\\PvtLeesion06.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtleesion06\\pvtleesion06\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{73FD171B-103E-435C-A877-8204342BF5C4}|PvtLeesion06\\PvtLeesion06.csproj|solutionrelative:pvtleesion06\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73FD171B-103E-435C-A877-8204342BF5C4}|PvtLeesion06\\PvtLeesion06.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtleesion06\\pvtleesion06\\views\\shared\\components\\category\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{73FD171B-103E-435C-A877-8204342BF5C4}|PvtLeesion06\\PvtLeesion06.csproj|solutionrelative:pvtleesion06\\views\\shared\\components\\category\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73FD171B-103E-435C-A877-8204342BF5C4}|PvtLeesion06\\PvtLeesion06.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtleesion06\\pvtleesion06\\viewcomponents\\categoryviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73FD171B-103E-435C-A877-8204342BF5C4}|PvtLeesion06\\PvtLeesion06.csproj|solutionrelative:pvtleesion06\\viewcomponents\\categoryviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73FD171B-103E-435C-A877-8204342BF5C4}|PvtLeesion06\\PvtLeesion06.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtleesion06\\pvtleesion06\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73FD171B-103E-435C-A877-8204342BF5C4}|PvtLeesion06\\PvtLeesion06.csproj|solutionrelative:pvtleesion06\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73FD171B-103E-435C-A877-8204342BF5C4}|PvtLeesion06\\PvtLeesion06.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtleesion06\\pvtleesion06\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73FD171B-103E-435C-A877-8204342BF5C4}|PvtLeesion06\\PvtLeesion06.csproj|solutionrelative:pvtleesion06\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73FD171B-103E-435C-A877-8204342BF5C4}|PvtLeesion06\\PvtLeesion06.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtleesion06\\pvtleesion06\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73FD171B-103E-435C-A877-8204342BF5C4}|PvtLeesion06\\PvtLeesion06.csproj|solutionrelative:pvtleesion06\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLeesion06\\PvtLeesion06\\Program.cs",
+              "RelativeDocumentMoniker": "PvtLeesion06\\Program.cs",
+              "ToolTip": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLeesion06\\PvtLeesion06\\Program.cs",
+              "RelativeToolTip": "PvtLeesion06\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-12T07:01:26.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLeesion06\\PvtLeesion06\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "PvtLeesion06\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLeesion06\\PvtLeesion06\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "PvtLeesion06\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAmwH4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-12T07:01:05.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RazorCode.cshtml",
+              "DocumentMoniker": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLeesion06\\PvtLeesion06\\Views\\Home\\RazorCode.cshtml",
+              "RelativeDocumentMoniker": "PvtLeesion06\\Views\\Home\\RazorCode.cshtml",
+              "ToolTip": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLeesion06\\PvtLeesion06\\Views\\Home\\RazorCode.cshtml",
+              "RelativeToolTip": "PvtLeesion06\\Views\\Home\\RazorCode.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAmwC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-12T07:00:13.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLeesion06\\PvtLeesion06\\Views\\Shared\\Components\\Category\\Default.cshtml",
+              "RelativeDocumentMoniker": "PvtLeesion06\\Views\\Shared\\Components\\Category\\Default.cshtml",
+              "ToolTip": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLeesion06\\PvtLeesion06\\Views\\Shared\\Components\\Category\\Default.cshtml",
+              "RelativeToolTip": "PvtLeesion06\\Views\\Shared\\Components\\Category\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-12T06:59:00.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLeesion06\\PvtLeesion06\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "PvtLeesion06\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLeesion06\\PvtLeesion06\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "PvtLeesion06\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-12T06:46:51.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLeesion06\\PvtLeesion06\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "PvtLeesion06\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLeesion06\\PvtLeesion06\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "PvtLeesion06\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAmwB8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-12T06:46:39.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLeesion06\\PvtLeesion06\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "PvtLeesion06\\Views\\Home\\About.cshtml",
+              "ToolTip": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLeesion06\\PvtLeesion06\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "PvtLeesion06\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-12T06:45:42.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CategoryViewComponent.cs",
+              "DocumentMoniker": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLeesion06\\PvtLeesion06\\ViewComponents\\CategoryViewComponent.cs",
+              "RelativeDocumentMoniker": "PvtLeesion06\\ViewComponents\\CategoryViewComponent.cs",
+              "ToolTip": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLeesion06\\PvtLeesion06\\ViewComponents\\CategoryViewComponent.cs",
+              "RelativeToolTip": "PvtLeesion06\\ViewComponents\\CategoryViewComponent.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAmwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-12T06:45:16.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLeesion06\\PvtLeesion06\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "PvtLeesion06\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLeesion06\\PvtLeesion06\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "PvtLeesion06\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-12T06:44:23.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLeesion06\\PvtLeesion06\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "PvtLeesion06\\Models\\Category.cs",
+              "ToolTip": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLeesion06\\PvtLeesion06\\Models\\Category.cs",
+              "RelativeToolTip": "PvtLeesion06\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-12T06:44:10.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLeesion06\\PvtLeesion06\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "PvtLeesion06\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLeesion06\\PvtLeesion06\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "PvtLeesion06\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-12T06:43:14.865Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
