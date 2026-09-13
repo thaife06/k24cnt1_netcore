@@ -1,0 +1,48 @@
+﻿@model List<PvtLesson07Models.Models.DataModels.PvtMember>
+
+@{
+    ViewData["Title"] = "Danh sách thành viên";
+}
+
+<div class="container">
+    <h1>Danh sách thành viên</h1>
+
+    <p>
+        <a asp-controller="PvtMember"
+           asp-action="Create"
+           class="btn btn-primary">
+            Thêm mới
+        </a>
+    </p>
+
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>PvtMemberId</th>
+                <th>PvtUserName</th>
+                <th>PvtPassword</th>
+                <th>PvtFullName</th>
+                <th>PvtEmail</th>
+                <th></th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.PvtMemberId</td>
+                    <td>@item.PvtUserName</td>
+                    <td>@item.PvtPassword</td>
+                    <td>@item.PvtFullName</td>
+                    <td>@item.PvtEmail</td>
+                    <td>
+                        <a href="#">Edit</a> |
+                        <a href="#">Details</a> |
+                        <a href="#">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
