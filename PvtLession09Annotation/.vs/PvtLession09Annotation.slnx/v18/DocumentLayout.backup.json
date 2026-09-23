@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession09Annotation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{82D8493D-35F0-4D4D-BE2C-2C5CF1D82915}|PvtLession09Annotation\\PvtLession09Annotation.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtlession09annotation\\pvtlession09annotation\\views\\home\\student.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82D8493D-35F0-4D4D-BE2C-2C5CF1D82915}|PvtLession09Annotation\\PvtLession09Annotation.csproj|solutionrelative:pvtlession09annotation\\views\\home\\student.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82D8493D-35F0-4D4D-BE2C-2C5CF1D82915}|PvtLession09Annotation\\PvtLession09Annotation.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtlession09annotation\\pvtlession09annotation\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82D8493D-35F0-4D4D-BE2C-2C5CF1D82915}|PvtLession09Annotation\\PvtLession09Annotation.csproj|solutionrelative:pvtlession09annotation\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82D8493D-35F0-4D4D-BE2C-2C5CF1D82915}|PvtLession09Annotation\\PvtLession09Annotation.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtlession09annotation\\pvtlession09annotation\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82D8493D-35F0-4D4D-BE2C-2C5CF1D82915}|PvtLession09Annotation\\PvtLession09Annotation.csproj|solutionrelative:pvtlession09annotation\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82D8493D-35F0-4D4D-BE2C-2C5CF1D82915}|PvtLession09Annotation\\PvtLession09Annotation.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtlession09annotation\\pvtlession09annotation\\controllers\\pvtmembercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82D8493D-35F0-4D4D-BE2C-2C5CF1D82915}|PvtLession09Annotation\\PvtLession09Annotation.csproj|solutionrelative:pvtlession09annotation\\controllers\\pvtmembercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82D8493D-35F0-4D4D-BE2C-2C5CF1D82915}|PvtLession09Annotation\\PvtLession09Annotation.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtlession09annotation\\pvtlession09annotation\\views\\pvtmember\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82D8493D-35F0-4D4D-BE2C-2C5CF1D82915}|PvtLession09Annotation\\PvtLession09Annotation.csproj|solutionrelative:pvtlession09annotation\\views\\pvtmember\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82D8493D-35F0-4D4D-BE2C-2C5CF1D82915}|PvtLession09Annotation\\PvtLession09Annotation.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtlession09annotation\\pvtlession09annotation\\views\\pvtmember\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82D8493D-35F0-4D4D-BE2C-2C5CF1D82915}|PvtLession09Annotation\\PvtLession09Annotation.csproj|solutionrelative:pvtlession09annotation\\views\\pvtmember\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82D8493D-35F0-4D4D-BE2C-2C5CF1D82915}|PvtLession09Annotation\\PvtLession09Annotation.csproj|d:\\appnetcore\\k24cnt1\\k24cnt1_netcore\\pvtlession09annotation\\pvtlession09annotation\\models\\pvtmemberregister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82D8493D-35F0-4D4D-BE2C-2C5CF1D82915}|PvtLession09Annotation\\PvtLession09Annotation.csproj|solutionrelative:pvtlession09annotation\\models\\pvtmemberregister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Student.cshtml",
+              "DocumentMoniker": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession09Annotation\\PvtLession09Annotation\\Views\\Home\\Student.cshtml",
+              "RelativeDocumentMoniker": "PvtLession09Annotation\\Views\\Home\\Student.cshtml",
+              "ToolTip": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession09Annotation\\PvtLession09Annotation\\Views\\Home\\Student.cshtml",
+              "RelativeToolTip": "PvtLession09Annotation\\Views\\Home\\Student.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-23T15:53:38.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession09Annotation\\PvtLession09Annotation\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "PvtLession09Annotation\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession09Annotation\\PvtLession09Annotation\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "PvtLession09Annotation\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T15:53:10.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession09Annotation\\PvtLession09Annotation\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "PvtLession09Annotation\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession09Annotation\\PvtLession09Annotation\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "PvtLession09Annotation\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAmwEgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-23T15:52:09.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PvtMemberController.cs",
+              "DocumentMoniker": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession09Annotation\\PvtLession09Annotation\\Controllers\\PvtMemberController.cs",
+              "RelativeDocumentMoniker": "PvtLession09Annotation\\Controllers\\PvtMemberController.cs",
+              "ToolTip": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession09Annotation\\PvtLession09Annotation\\Controllers\\PvtMemberController.cs",
+              "RelativeToolTip": "PvtLession09Annotation\\Controllers\\PvtMemberController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T15:48:55.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession09Annotation\\PvtLession09Annotation\\Views\\PvtMember\\Index.cshtml",
+              "RelativeDocumentMoniker": "PvtLession09Annotation\\Views\\PvtMember\\Index.cshtml",
+              "ToolTip": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession09Annotation\\PvtLession09Annotation\\Views\\PvtMember\\Index.cshtml",
+              "RelativeToolTip": "PvtLession09Annotation\\Views\\PvtMember\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-23T15:47:01.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession09Annotation\\PvtLession09Annotation\\Views\\PvtMember\\Create.cshtml",
+              "RelativeDocumentMoniker": "PvtLession09Annotation\\Views\\PvtMember\\Create.cshtml",
+              "ToolTip": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession09Annotation\\PvtLession09Annotation\\Views\\PvtMember\\Create.cshtml",
+              "RelativeToolTip": "PvtLession09Annotation\\Views\\PvtMember\\Create.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAQwEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-23T15:45:11.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PvtMemberRegister.cs",
+              "DocumentMoniker": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession09Annotation\\PvtLession09Annotation\\Models\\PvtMemberRegister.cs",
+              "RelativeDocumentMoniker": "PvtLession09Annotation\\Models\\PvtMemberRegister.cs",
+              "ToolTip": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession09Annotation\\PvtLession09Annotation\\Models\\PvtMemberRegister.cs",
+              "RelativeToolTip": "PvtLession09Annotation\\Models\\PvtMemberRegister.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAmwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T15:43:32.568Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

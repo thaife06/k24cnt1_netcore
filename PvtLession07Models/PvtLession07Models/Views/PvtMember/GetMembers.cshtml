@@ -1,5 +1,20 @@
-﻿@{
+﻿@model IEnumerable<PvtLession08Models.Models.DataModels.PvtMember>
+
+@{
     ViewData["Title"] = "Get Members";
 }
 
 <h1>Get Members</h1>
+
+<ul>
+
+    @foreach (var member in Model)
+    {
+        <li>
+            @member.PvtUserName -
+            @member.PvtFullName -
+            @member.PvtEmail
+        </li>
+    }
+
+</ul>

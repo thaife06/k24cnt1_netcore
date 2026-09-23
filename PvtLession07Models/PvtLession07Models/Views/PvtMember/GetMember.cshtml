@@ -1,5 +1,16 @@
-﻿@{
+﻿@model PvtLession08Models.Models.DataModels.PvtMember
+
+@{
     ViewData["Title"] = "Get Member";
 }
 
 <h1>Get Member</h1>
+
+@if (Model != null)
+{
+    <p><strong>ID:</strong> @Model.PvtMemberId</p>
+    <p><strong>UserName:</strong> @Model.PvtUserName</p>
+    <p><strong>Password:</strong> @Model.PvtPassword</p>
+    <p><strong>FullName:</strong> @Model.PvtFullName</p>
+    <p><strong>Email:</strong> @Model.PvtEmail</p>
+}

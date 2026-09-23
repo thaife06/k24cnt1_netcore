@@ -1,0 +1,36 @@
+@model IEnumerable<PvtLession09Annotation.Models.PvtMemberRegister>
+
+@{
+    ViewData["Title"] = "Thành viên";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h1>Danh sách thành viên</h1>
+    <a asp-action="Create" class="btn btn-primary">Thêm mới thành viên</a>
+</div>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>PvtMemberId</th>
+            <th>Tên đăng nhập</th>
+            <th>PvtEmail</th>
+            <th>PvtPhoneNumber</th>
+            <th>PvtFullName</th>
+            <th>PvtBirthday</th>
+        </tr>
+    </thead>
+    <tbody>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.PvtMemberId</td>
+            <td>@item.PvtUserName</td>
+            <td>@item.PvtEmail</td>
+            <td>@item.PvtPhoneNumber</td>
+            <td>@item.PvtFullName</td>
+            <td>@item.PvtBirthday?.ToString("dd/MM/yyyy HH:mm")</td>
+        </tr>
+    }
+    </tbody>
+</table>

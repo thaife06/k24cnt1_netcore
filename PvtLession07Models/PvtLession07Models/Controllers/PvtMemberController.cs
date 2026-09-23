@@ -1,7 +1,7 @@
 ﻿using Microsoft.AspNetCore.Mvc;
-using PvtLesson07Models.Models.DataModels;
+using PvtLession08Models.Models.DataModels;
 
-namespace PvtLesson07Models.Controllers
+namespace PvtLession08Models.Controllers
 {
     public class PvtMemberController : Controller
     {
@@ -10,102 +10,173 @@ namespace PvtLesson07Models.Controllers
         {
             new PvtMember
             {
-                PvtMemberId = "d1084516-1aeb-4842-a8d1-7f37938059d",
-                PvtUserName = "chungtv",
+                PvtMemberId = Guid.NewGuid().ToString(),
+                PvtUserName = "nguyenvana",
                 PvtPassword = "123456",
-                PvtFullName = "Trịnh Văn Chung",
-                PvtEmail = "chungtrinh@example.com"
+                PvtFullName = "Nguyễn Văn A",
+                PvtEmail = "nguyenvana@gmail.com"
             },
 
             new PvtMember
             {
-                PvtMemberId = "d4c2cbac-7349-443a-9379-c8731ce8843e",
-                PvtUserName = "tranthibinh",
+                PvtMemberId = Guid.NewGuid().ToString(),
+                PvtUserName = "tranthib",
                 PvtPassword = "123456",
-                PvtFullName = "Trần Thị Bình",
-                PvtEmail = "tranthibinh@example.com"
+                PvtFullName = "Trần Thị B",
+                PvtEmail = "tranthib@gmail.com"
             },
 
             new PvtMember
             {
-                PvtMemberId = "99f1316f-c543-4566-b3f2-0097ed559e7b",
-                PvtUserName = "levancuong",
+                PvtMemberId = Guid.NewGuid().ToString(),
+                PvtUserName = "levanc",
                 PvtPassword = "123456",
-                PvtFullName = "Lê Văn Cường",
-                PvtEmail = "levancuong@example.com"
-            },
-
-            new PvtMember
-            {
-                PvtMemberId = "6b97d117-d5e1-43e2-90aa-2653663305e0",
-                PvtUserName = "phamthiduyen",
-                PvtPassword = "123456",
-                PvtFullName = "Phạm Thị Duyên",
-                PvtEmail = "phamthiduyen@example.com"
-            },
-
-            new PvtMember
-            {
-                PvtMemberId = "806e5462-2534-4ce9-b1c2-a0656327f426",
-                PvtUserName = "hoangminhduc",
-                PvtPassword = "123456",
-                PvtFullName = "Hoàng Minh Đức",
-                PvtEmail = "hoangminhduc@example.com"
-            },
-
-            new PvtMember
-            {
-                PvtMemberId = "ff2d499e-ba9b-401b-83cf-73648707c2d1",
-                PvtUserName = "userTest",
-                PvtPassword = "1",
-                PvtFullName = "Test Văn User",
-                PvtEmail = "info@devmaster.vn"
+                PvtFullName = "Lê Văn C",
+                PvtEmail = "levanc@gmail.com"
             }
         };
 
-        // Danh sách thành viên
+
+        // GET: /PvtMember
         public IActionResult Index()
         {
             return View(members);
         }
 
-        // Hiển thị form thêm mới
+
+        // GET: /PvtMember/GetMembers
+        public IActionResult GetMembers()
+        {
+            return View(members);
+        }
+
+
+        // GET: /PvtMember/GetMember?id=...
+        public IActionResult GetMember(string id)
+        {
+            var member = members.FirstOrDefault(x => x.PvtMemberId == id);
+
+            if (member == null)
+            {
+                return NotFound();
+            }
+
+            return View(member);
+        }
+
+
+        // =========================
+        // CREATE
+        // =========================
+
+        // Hiển thị form thêm
         [HttpGet]
         public IActionResult Create()
         {
             return View();
         }
 
-        // Xử lý thêm mới
+
+        // Nhận dữ liệu thêm
         [HttpPost]
         [ValidateAntiForgeryToken]
         public IActionResult Create(PvtMember member)
         {
             if (ModelState.IsValid)
             {
-                if (string.IsNullOrEmpty(member.PvtMemberId))
-                {
-                    member.PvtMemberId = Guid.NewGuid().ToString();
-                }
+                member.PvtMemberId = Guid.NewGuid().ToString();
 
                 members.Add(member);
 
-                return RedirectToAction("Index");
+                return RedirectToAction(nameof(Index));
             }
 
             return View(member);
         }
 
-        // Get Member
-        public IActionResult GetMember()
+
+        // =========================
+        // EDIT
+        // =========================
+
+        // Hiển thị form sửa
+        [HttpGet]
+        public IActionResult Edit(string id)
         {
-            return View();
+            var member = members.FirstOrDefault(x => x.PvtMemberId == id);
+
+            if (member == null)
+            {
+                return NotFound();
+            }
+
+            return View(member);
         }
 
-        // Get Members
-        public IActionResult GetMembers()
+
+        // Nhận dữ liệu sửa
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public IActionResult Edit(string id, PvtMember member)
         {
-            return View();
+            if (id != member.PvtMemberId)
+            {
+                return NotFound();
+            }
+
+            if (ModelState.IsValid)
+            {
+                var oldMember = members.FirstOrDefault(x => x.PvtMemberId == id);
+
+                if (oldMember == null)
+                {
+                    return NotFound();
+                }
+
+                oldMember.PvtUserName = member.PvtUserName;
+                oldMember.PvtPassword = member.PvtPassword;
+                oldMember.PvtFullName = member.PvtFullName;
+                oldMember.PvtEmail = member.PvtEmail;
+
+                return RedirectToAction(nameof(Index));
+            }
+
+            return View(member);
+        }
+
+
+        // =========================
+        // DELETE
+        // =========================
+
+        // Hiển thị xác nhận xóa
+        [HttpGet]
+        public IActionResult Delete(string id)
+        {
+            var member = members.FirstOrDefault(x => x.PvtMemberId == id);
+
+            if (member == null)
+            {
+                return NotFound();
+            }
+
+            return View(member);
+        }
+
+
+        // Thực hiện xóa
+        [HttpPost, ActionName("Delete")]
+        [ValidateAntiForgeryToken]
+        public IActionResult DeleteConfirmed(string id)
+        {
+            var member = members.FirstOrDefault(x => x.PvtMemberId == id);
+
+            if (member != null)
+            {
+                members.Remove(member);
+            }
+
+            return RedirectToAction(nameof(Index));
         }
     }
 }

@@ -1,9 +1,8 @@
 using Microsoft.AspNetCore.Mvc;
-
-using PvtLesson07Models.Models;
+using PvtLesson08Models.Models;
 using System.Diagnostics;
 
-namespace PvtLesson07Models.Controllers
+namespace PvtLesson08Models.Controllers
 {
     public class HomeController : Controller
     {

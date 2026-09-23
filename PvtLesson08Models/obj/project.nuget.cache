@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "dgSpecHash": "VqyB4oRjkOU=",
+  "success": false,
+  "projectFilePath": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLesson08Models\\PvtLesson08Models.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1103",
+      "level": "Error",
+      "message": "Unable to find a stable package Microsoft.VisualStudio.Web.CodeGeneration.Design with version (>= 10.0.11)\r\n  - Found 158 version(s) in nuget.org [ Nearest version: 11.0.0-preview.1.26156.3 ]\r\n  - Found 0 version(s) in Microsoft Visual Studio Offline Packages",
+      "projectPath": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLesson08Models\\PvtLesson08Models.csproj",
+      "filePath": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLesson08Models\\PvtLesson08Models.csproj",
+      "libraryId": "Microsoft.VisualStudio.Web.CodeGeneration.Design",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

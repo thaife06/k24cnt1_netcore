@@ -1,0 +1,70 @@
+﻿@model PvtLession08Models.Models.DataModels.PvtMember
+
+@{
+    ViewData["Title"] = "Chi tiết thành viên";
+}
+
+<div class="container">
+
+    <h1>Chi tiết thành viên</h1>
+
+    <dl class="row">
+
+        <dt class="col-sm-3">
+            PvtMemberId
+        </dt>
+
+        <dd class="col-sm-9">
+            @Model.PvtMemberId
+        </dd>
+
+
+        <dt class="col-sm-3">
+            PvtUserName
+        </dt>
+
+        <dd class="col-sm-9">
+            @Model.PvtUserName
+        </dd>
+
+
+        <dt class="col-sm-3">
+            PvtPassword
+        </dt>
+
+        <dd class="col-sm-9">
+            @Model.PvtPassword
+        </dd>
+
+
+        <dt class="col-sm-3">
+            PvtFullName
+        </dt>
+
+        <dd class="col-sm-9">
+            @Model.PvtFullName
+        </dd>
+
+
+        <dt class="col-sm-3">
+            PvtEmail
+        </dt>
+
+        <dd class="col-sm-9">
+            @Model.PvtEmail
+        </dd>
+
+    </dl>
+
+    <a asp-action="Edit"
+       asp-route-id="@Model.PvtMemberId"
+       class="btn btn-primary">
+        Sửa
+    </a>
+
+    <a asp-action="Index"
+       class="btn btn-secondary">
+        Quay lại
+    </a>
+
+</div>

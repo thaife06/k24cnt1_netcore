@@ -1,4 +1,4 @@
-namespace PvtLesson07Models.Models
+namespace PvtLesson08Models.Models
 {
     public class ErrorViewModel
     {

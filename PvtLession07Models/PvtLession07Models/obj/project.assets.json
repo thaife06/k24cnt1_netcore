@@ -14,9 +14,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession07Models\\PvtLession07Models\\PvtLession07Models.csproj",
-      "projectName": "PvtLession07Models",
-      "projectPath": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession07Models\\PvtLession07Models\\PvtLession07Models.csproj",
+      "projectUniqueName": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession07Models\\PvtLession07Models\\PvtLession08Models.csproj",
+      "projectName": "PvtLession08Models",
+      "projectPath": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession07Models\\PvtLession07Models\\PvtLession08Models.csproj",
       "packagesPath": "C:\\Users\\Lenovo\\.nuget\\packages\\",
       "outputPath": "D:\\APPNETCORE\\K24CNT1\\k24cnt1_netcore\\PvtLession07Models\\PvtLession07Models\\obj\\",
       "projectStyle": "PackageReference",

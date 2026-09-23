@@ -1,0 +1,63 @@
+﻿@model IEnumerable<PvtLesson08Models.Models.PvtMember>
+
+@{
+    ViewData["Title"] = "Danh sách thành viên";
+}
+
+<div class="card p-3">
+    <div class="card-header">
+        <h1>@ViewData["Title"]</h1> 
+        <a asp-action="PvtCreate">Thêm  mới</a>
+    </div>
+
+    <div class="card-body">
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>
+                        @Html.DisplayNameFor(model => model.PvtMemberId)
+                    </th>
+                    <th>
+                        @Html.DisplayNameFor(model => model.PvtUserName)
+                    </th>
+                    <th>
+                        @Html.DisplayNameFor(model => model.PvtPassword)
+                    </th>
+                    <th>
+                        @Html.DisplayNameFor(model => model.PvtFullName)
+                    </th>
+                    <th>
+                        @Html.DisplayNameFor(model => model.PvtEmail)
+                    </th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody>
+            @foreach (var item in Model) {
+                <tr>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.PvtMemberId)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.PvtUserName)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.PvtPassword)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.PvtFullName)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.PvtEmail)
+                    </td>
+                    <td>
+                        @Html.ActionLink("Sửa", "PvtEdit", new {  id=item.PvtMemberId }) |
+                        @Html.ActionLink("Xem chi tiết", "PvtDetails", new { id = item.PvtMemberId }) |
+                            @Html.ActionLink("Xóa", "PvtDelete", new { id = item.PvtMemberId })
+                    </td>
+                </tr>
+            }
+            </tbody>
+        </table>
+    </div>
+</div>

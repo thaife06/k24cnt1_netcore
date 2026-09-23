@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "PvtLession09Annotation/1.0.0": {
+        "runtime": {
+          "PvtLession09Annotation.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PvtLession09Annotation/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

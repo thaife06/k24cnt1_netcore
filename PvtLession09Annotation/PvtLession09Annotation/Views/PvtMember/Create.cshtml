@@ -1,0 +1,76 @@
+﻿@model PvtLesson09Annotation.Models.PvtMemberRegister
+
+@{
+    ViewData["Title"] = "Thêm mới thành viên";
+}
+
+<h1>Thêm mới thành viên</h1>
+
+<h4>PvtMemberRegister</h4>
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Create" method="post">
+
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="form-group mb-2">
+                <label asp-for="PvtMemberId" class="control-label"></label>
+                <input asp-for="PvtMemberId" class="form-control" />
+                <span asp-validation-for="PvtMemberId" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-2">
+                <label asp-for="PvtUserName" class="control-label"></label>
+                <input asp-for="PvtUserName" class="form-control" />
+                <span asp-validation-for="PvtUserName" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-2">
+                <label asp-for="PvtPassword" class="control-label"></label>
+                <input asp-for="PvtPassword" class="form-control" />
+                <span asp-validation-for="PvtPassword" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-2">
+                <label asp-for="PvtEmail" class="control-label"></label>
+                <input asp-for="PvtEmail" class="form-control" />
+                <span asp-validation-for="PvtEmail" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-2">
+                <label asp-for="PvtPhoneNumber" class="control-label"></label>
+                <input asp-for="PvtPhoneNumber" class="form-control" />
+                <span asp-validation-for="PvtPhoneNumber" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-2">
+                <label asp-for="PvtFullName" class="control-label"></label>
+                <input asp-for="PvtFullName" class="form-control" />
+                <span asp-validation-for="PvtFullName" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-2">
+                <label asp-for="PvtBirthday" class="control-label"></label>
+                <input asp-for="PvtBirthday" class="form-control" />
+                <span asp-validation-for="PvtBirthday" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mt-2">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+
+        </form>
+
+        <div class="mt-2">
+            <a asp-action="Index">Back to List</a>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
