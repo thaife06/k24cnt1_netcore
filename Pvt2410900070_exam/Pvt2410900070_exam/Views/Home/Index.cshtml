@@ -1,0 +1,29 @@
+@{
+    ViewData["Title"] = "Trang chủ";
+}
+
+<section class="hero-section rounded-4 shadow-sm p-4 p-lg-5">
+    <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+            <span class="badge bg-light text-primary mb-3 px-3 py-2">BÀI ĐÁNH GIÁ GIỮA HỌC PHẦN</span>
+            <h1 class="display-5 fw-bold mb-3">Quản lý thông tin sinh viên</h1>
+            <p class="lead mb-4 opacity-90">
+                Ứng dụng ASP.NET Core MVC sử dụng Entity Framework Core và Microsoft SQL Server.
+                Giao diện được xây dựng bằng Bootstrap và CSS.
+            </p>
+            <div class="d-flex flex-wrap gap-2">
+                <a class="btn btn-light btn-lg px-4" asp-controller="Student" asp-action="Index">
+                    Danh sách sinh viên
+                </a>
+                <a class="btn btn-outline-light btn-lg px-4" asp-controller="Home" asp-action="PvtAbout">
+                    Thông tin sinh viên
+                </a>
+            </div>
+        </div>
+        <div class="col-lg-4 text-center">
+            <div class="hero-icon">PVT</div>
+            <div class="mt-3 fw-semibold">Phạm Văn Thái</div>
+            <div class="small opacity-75">MSSV: 2410900070</div>
+        </div>
+    </div>
+</section>

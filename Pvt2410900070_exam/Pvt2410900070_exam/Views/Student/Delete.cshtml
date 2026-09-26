@@ -1,0 +1,28 @@
+@model Pvt2410900070_exam.Models.PvtStudent
+
+@{
+    ViewData["Title"] = "Xóa sinh viên";
+}
+
+<div class="row justify-content-center">
+    <div class="col-lg-7">
+        <div class="card border-0 shadow-sm">
+            <div class="card-body p-4 p-lg-5 text-center">
+                <div class="danger-icon mx-auto mb-3">!</div>
+                <h1 class="h3 fw-bold">Xóa sinh viên?</h1>
+                <p class="text-secondary">Bạn có chắc muốn xóa bản ghi sau khỏi bảng PvtStudent?</p>
+                <div class="bg-light rounded-3 p-3 my-4 text-start">
+                    <div class="fw-bold">@Model.PvtName</div>
+                    <div class="small text-secondary">ID: @Model.Id • Giới tính: @Model.PvtGender</div>
+                </div>
+                <form asp-action="Delete">
+                    <input type="hidden" asp-for="Id" />
+                    <div class="d-flex justify-content-center gap-2">
+                        <button type="submit" class="btn btn-danger px-4">Xóa</button>
+                        <a asp-action="Index" class="btn btn-outline-secondary px-4">Hủy</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

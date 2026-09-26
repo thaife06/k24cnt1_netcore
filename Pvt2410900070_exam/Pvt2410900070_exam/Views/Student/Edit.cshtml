@@ -1,0 +1,68 @@
+@model Pvt2410900070_exam.Models.PvtStudent
+
+@{
+    ViewData["Title"] = "Chỉnh sửa sinh viên";
+}
+
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <div class="card border-0 shadow-sm">
+            <div class="card-header bg-white border-0 pt-4 px-4">
+                <h1 class="h3 fw-bold mb-1">Chỉnh sửa sinh viên</h1>
+                <p class="text-secondary mb-0">Cập nhật bản ghi #@Model.Id trong bảng PvtStudent.</p>
+            </div>
+            <div class="card-body p-4">
+                <form asp-action="Edit">
+                    <input type="hidden" asp-for="Id" />
+                    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label asp-for="PvtName" class="form-label fw-semibold"></label>
+                            <input asp-for="PvtName" class="form-control" />
+                            <span asp-validation-for="PvtName" class="text-danger"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="PvtGender" class="form-label fw-semibold"></label>
+                            <select asp-for="PvtGender" class="form-select">
+                                <option>Nam</option>
+                                <option>Nữ</option>
+                                <option>Khác</option>
+                            </select>
+                            <span asp-validation-for="PvtGender" class="text-danger"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="PvtBirthDay" class="form-label fw-semibold"></label>
+                            <input asp-for="PvtBirthDay" class="form-control" />
+                            <span asp-validation-for="PvtBirthDay" class="text-danger"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="PvtEmail" class="form-label fw-semibold"></label>
+                            <input asp-for="PvtEmail" class="form-control" />
+                            <span asp-validation-for="PvtEmail" class="text-danger"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="PvtPhone" class="form-label fw-semibold"></label>
+                            <input asp-for="PvtPhone" class="form-control" />
+                            <span asp-validation-for="PvtPhone" class="text-danger"></span>
+                        </div>
+                        <div class="col-md-6 d-flex align-items-center pt-md-4">
+                            <div class="form-check form-switch">
+                                <input class="form-check-input" asp-for="PvtActive" />
+                                <label class="form-check-label fw-semibold" asp-for="PvtActive">Đang hoạt động</label>
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-4" />
+                    <div class="d-flex gap-2">
+                        <button type="submit" class="btn btn-primary px-4">Lưu thay đổi</button>
+                        <a asp-action="Index" class="btn btn-outline-secondary">Quay lại</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

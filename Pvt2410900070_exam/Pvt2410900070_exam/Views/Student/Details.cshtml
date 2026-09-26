@@ -1,0 +1,36 @@
+@model Pvt2410900070_exam.Models.PvtStudent
+
+@{
+    ViewData["Title"] = "Chi tiết sinh viên";
+}
+
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <div class="card border-0 shadow-sm">
+            <div class="card-body p-4 p-lg-5">
+                <div class="d-flex justify-content-between align-items-start gap-3 mb-4">
+                    <div>
+                        <span class="text-primary fw-semibold small">PVT STUDENT</span>
+                        <h1 class="h3 fw-bold mb-1">Chi tiết sinh viên</h1>
+                        <p class="text-secondary mb-0">Mã bản ghi: #@Model.Id</p>
+                    </div>
+                    <span class="badge @(Model.PvtActive ? "text-bg-success" : "text-bg-secondary") px-3 py-2">
+                        @(Model.PvtActive ? "Đang hoạt động" : "Không hoạt động")
+                    </span>
+                </div>
+                <div class="info-list">
+                    <div><span>Họ và tên</span><strong>@Model.PvtName</strong></div>
+                    <div><span>Giới tính</span><strong>@Model.PvtGender</strong></div>
+                    <div><span>Ngày sinh</span><strong>@(Model.PvtBirthDay?.ToString("dd/MM/yyyy") ?? "Chưa cập nhật")</strong></div>
+                    <div><span>Email</span><strong>@(Model.PvtEmail ?? "Chưa cập nhật")</strong></div>
+                    <div><span>Số điện thoại</span><strong>@(Model.PvtPhone ?? "Chưa cập nhật")</strong></div>
+                </div>
+                <hr class="my-4" />
+                <div class="d-flex gap-2">
+                    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Chỉnh sửa</a>
+                    <a asp-action="Index" class="btn btn-outline-secondary">Quay lại danh sách</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

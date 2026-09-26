@@ -1,0 +1,39 @@
+@{
+    ViewData["Title"] = "Thông tin sinh viên";
+}
+
+<div class="row justify-content-center">
+    <div class="col-xl-9">
+        <div class="card border-0 shadow-sm overflow-hidden">
+            <div class="about-header p-4 p-lg-5">
+                <span class="badge bg-light text-primary mb-3">PVT ABOUT</span>
+                <h1 class="display-6 fw-bold mb-2">Thông tin sinh viên</h1>
+                <p class="mb-0 opacity-75">Thông tin cá nhân phục vụ bài đánh giá giữa học phần .NET.</p>
+            </div>
+            <div class="card-body p-4 p-lg-5">
+                <div class="row g-4">
+                    <div class="col-md-5 text-center">
+                        <div class="student-avatar mx-auto">PVT</div>
+                        <h2 class="h4 fw-bold mt-3 mb-1">Phạm Văn Thái</h2>
+                        <div class="text-muted">MSSV: 2410900070</div>
+                    </div>
+                    <div class="col-md-7">
+                        <div class="info-list">
+                            <div><span>Họ và tên</span><strong>Phạm Văn Thái</strong></div>
+                            <div><span>Mã sinh viên</span><strong>2410900070</strong></div>
+                            <div><span>Giới tính </span><strong>Nam</strong></div>
+                            <div><span>Ngày sinh</span><strong>08/11/2006</strong></div>
+                            <div><span>Email</span><strong>thaint2006ok@gmail.com</strong></div>
+                            <div><span>Số điện thoại</span><strong>0393572964</strong></div>
+                        </div>
+                    </div>
+                </div>
+                <hr class="my-4" />
+                <div class="d-flex flex-wrap gap-2">
+                    <a class="btn btn-primary" asp-controller="Student" asp-action="Index">Quản lý sinh viên</a>
+                    <a class="btn btn-outline-secondary" asp-controller="Home" asp-action="Index">Về trang chủ</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
